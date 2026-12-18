@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "timezone": "America/Chicago",
+  "schedule": {
+    "targetDaysPerWeek": 3,
+    "aspirationalDaysPerWeek": 4,
+    "days": [
+      {
+        "weekday": "Monday",
+        "location": "home",
+        "name": "Core & Push-ups",
+        "fallback": "Tuesday",
+        "exercises": [
+          {
+            "id": "push-up",
+            "name": "Push-ups",
+            "sets": 3,
+            "targetReps": 10
+          },
+          {
+            "id": "plank",
+            "name": "Plank",
+            "sets": 3,
+            "targetSeconds": 45
+          },
+          {
+            "id": "bicycle",
+            "name": "Bicycle",
+            "sets": 3,
+            "targetReps": 25,
+            "notes": "Confirm if reps are per side or total."
+          },
+          {
+            "id": "sit-up",
+            "name": "Sit-ups",
+            "sets": 3,
+            "targetReps": 20
+          }
+        ]
+      },
+      {
+        "weekday": "Wednesday",
+        "location": "gym",
+        "name": "Heavy Gym",
+        "fallback": "Thursday",
+        "exercises": [
+          {
+            "id": "deadlift",
+            "name": "Deadlift",
+            "sets": 3,
+            "targetReps": 10
+          },
+          {
+            "id": "row",
+            "name": "Row",
+            "sets": 2,
+            "targetReps": 10,
+            "notes": "Variation unspecified."
+          },
+          {
+            "id": "knees",
+            "name": "Knees",
+            "sets": 2,
+            "targetReps": 10,
+            "notes": "Movement unspecified."
+          },
+          {
+            "id": "dumbbells-wed",
+            "name": "Dumbbells",
+            "sets": 2,
+            "targetReps": 15,
+            "notes": "Movement unspecified."
+          },
+          {
+            "id": "pulldowns-wed",
+            "name": "Pull-downs",
+            "sets": 2,
+            "targetReps": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          {
+            "id": "lying-and-lifting",
+            "name": "Lying and lifting",
+            "sets": 3,
+            "targetReps": 10,
+            "notes": "Movement unspecified."
+          },
+          {
+            "id": "run-wed",
+            "name": "Run",
+            "sets": 1,
+            "targetSeconds": 600
+          }
+        ]
+      },
+      {
+        "weekday": "Friday",
+        "timeOfDay": "morning",
+        "location": "gym",
+        "name": "Friday Gym",
+        "fallback": "Sunday",
+        "exercises": [
+          {
+            "id": "squat",
+            "name": "Squats",
+            "sets": 3,
+            "targetReps": 10
+          },
+          {
+            "id": "incline-dumbbells",
+            "name": "Incline dumbbells",
+            "sets": 3,
+            "targetReps": 10
+          },
+          {
+            "id": "dumbbells-pull-in",
+            "name": "Dumbbells pull in",
+            "sets": 2,
+            "targetReps": 10
+          },
+          {
+            "id": "walk-and-knee-drops",
+            "name": "Walk and knee drops",
+            "sets": 2,
+            "targetReps": 10
+          },
+          {
+            "id": "lateral-pulldown",
+            "name": "Lateral pull-down",
+            "sets": 2,
+            "targetReps": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          {
+            "id": "run-fri",
+            "name": "Run",
+            "sets": 1,
+            "targetSeconds": 600
+          }
+        ]
+      }
+    ]
+  },
+  "sessionLogs": [],
+  "weightUnit": "lb"
+}
