@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "theme": {
+    "background": "#0c1220",
+    "surface": "#192437",
+    "accent": "#64edd0",
+    "text": "#f3f7fc"
+  },
+  "labels": {
+    "appName": "Gym Companion",
+    "homeTitle": "One set at a time."
+  },
+  "settings": {
+    "minRestSeconds": 60,
+    "readyHeartRateBelow": 120
+  }
+}
